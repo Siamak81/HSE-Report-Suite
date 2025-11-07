@@ -1,0 +1,56 @@
+<!DOCTYPE html><html lang="fa" dir="rtl" data-theme="light">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HSE Dust Suite v10.2</title>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo">🛡️</span>
+    <span>HSE Dust Suite</span>
+    <span class="ver">v10.2</span>
+  </div>
+  <div class="spacer"></div>
+  <div class="quick">
+    <button class="ghost" onclick="location.hash='#/dashboard'">داشبورد</button>
+    <button class="ghost" onclick="location.hash='#/data'">داده‌ها</button>
+    <button class="ghost" onclick="location.hash='#/results'">نتایج</button>
+    <button class="ghost" onclick="location.hash='#/archive'">آرشیو</button>
+  </div>
+  <label class="themeToggle">
+    <input type="checkbox" id="themeSwitch"/><span class="slider"></span><span class="label">تم تیره</span>
+  </label>
+</header>
+
+<main class="container">
+  <aside class="side">
+    <div class="side-card">
+      <div class="side-title">میان‌بُرها</div>
+      <a href="#/dashboard">داشبورد</a>
+      <a href="#/data">ورود/ویرایش داده</a>
+      <a href="#/results">گزارش و خروجی</a>
+      <a href="#/archive">آرشیو پروژه‌ها</a>
+    </div>
+    <div class="side-card">
+      <div class="side-title">راهنما</div>
+      <p>برای هر پروژه، داده‌های <b>گرد و غبار</b> و <b>آب صابون</b> به‌صورت جداگانه ذخیره می‌شوند.</p>
+      <p>برای خروجی Word نیازی به انتخاب قالب نیست؛ نرم‌افزار به‌صورت خودکار قالب پیش‌فرض هر عامل را استفاده می‌کند.</p>
+    </div>
+  </aside>
+  <section class="content">
+    <div id="root"></div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div>© 2025 — HSE Dust Suite</div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/file-saver@2.0.5/dist/FileSaver.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/pizzip@3.1.7/dist/pizzip.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/docxtemplater@3.37.11/build/docxtemplater.js"></script>
+<script src="app.js"></script>
+</body></html>
